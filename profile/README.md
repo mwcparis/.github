@@ -1,7 +1,7 @@
 <div align="center">
 
 <img
-  src="https://avatars.githubusercontent.com/u/371193204"
+  src="https://github.com/mwcparis.png"
   alt="Logo Modern Workplace Conference Paris"
   width="140"
 />
